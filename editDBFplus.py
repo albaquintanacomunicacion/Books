@@ -1,6 +1,6 @@
 ###
 ### editDBFplus.py
-### Autores: Javier Garcia and Fernando Rincon
+### Autores: Javier Garcia and Alba Quintana
 ###
 import dbf
 import os
