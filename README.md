@@ -1,0 +1,1 @@
+La visualización del ebook se realiza mediante una aplicación escrita con Python. Este proyecto "9 Claves para entender el lenguaje audiovisual" es un manual de conceptos que permite comprender una obra audiovisual. El ebook será publicado en Amazon el 25 de junio de 2026.
